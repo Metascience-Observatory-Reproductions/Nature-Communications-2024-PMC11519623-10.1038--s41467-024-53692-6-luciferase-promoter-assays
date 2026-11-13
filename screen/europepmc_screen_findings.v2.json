@@ -1,0 +1,462 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41467-024-53692-6",
+  "run_id": "r_rng_21326f15a56a2ef1",
+  "paper_metadata": {
+    "authors": "Linyong Shen, Xue Bai, Liru Zhao, Jiamei Zhou, Cheng Chang, Xinquan Li, Zhiping Cao, Yumao Li, Peng Luan, Hui Li, Hui Zhang",
+    "journal": "Nature Communications",
+    "year": 2024,
+    "doi": "10.1038/s41467-024-53692-6",
+    "journal_normalized": "Nature Communications",
+    "authors_list": [
+      {
+        "given": "Linyong",
+        "family": "Shen",
+        "full": "Linyong Shen"
+      },
+      {
+        "given": "Xue",
+        "family": "Bai",
+        "full": "Xue Bai"
+      },
+      {
+        "given": "Liru",
+        "family": "Zhao",
+        "full": "Liru Zhao"
+      },
+      {
+        "given": "Jiamei",
+        "family": "Zhou",
+        "full": "Jiamei Zhou"
+      },
+      {
+        "given": "Cheng",
+        "family": "Chang",
+        "full": "Cheng Chang"
+      },
+      {
+        "given": "Xinquan",
+        "family": "Li",
+        "full": "Xinquan Li"
+      },
+      {
+        "given": "Zhiping",
+        "family": "Cao",
+        "full": "Zhiping Cao"
+      },
+      {
+        "given": "Yumao",
+        "family": "Li",
+        "full": "Yumao Li"
+      },
+      {
+        "given": "Peng",
+        "family": "Luan",
+        "full": "Peng Luan"
+      },
+      {
+        "given": "Hui",
+        "family": "Li",
+        "full": "Hui Li"
+      },
+      {
+        "given": "Hui",
+        "family": "Zhang",
+        "full": "Hui Zhang"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41467_2024_53692_moesm13_fig_6f_numpy_legacy_0",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2024_53692_MOESM13_ESM.xlsx sheet Fig.6f, columns 'Fluc/Rluc', 'Normalization': 144…",
+      "description": "41467_2024_53692_MOESM13_ESM.xlsx sheet Fig.6f, columns 'Fluc/Rluc', 'Normalization': 144 values in 6 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.seed(0) (largest residual 1.6e-05 of the value range; a chance match this close is expected about 10^-140 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2024_53692_MOESM13_ESM.xlsx sheet Fig.6f, columns 'Fluc/Rluc', 'Normalization', cells I3:I47",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2024_53692_MOESM13_ESM.xlsx",
+        "page": null,
+        "generator": "numpy_legacy:normal:even",
+        "seed": 0,
+        "stream_position": 121,
+        "n_values": 144,
+        "n_blocks": 6,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 463.8,
+        "log10_chance": -139.6,
+        "sheet": "Fig.6f",
+        "column": "Fluc/Rluc",
+        "cells": [
+          "I3:I47"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          612.05,
+          723.86,
+          806.11,
+          644.43,
+          688.03,
+          665.19,
+          847.94,
+          753.78,
+          732.6,
+          638.41,
+          743.14,
+          646.05,
+          702.55,
+          649.13,
+          754.11,
+          746.13,
+          683.34,
+          731.68,
+          612.56,
+          580.7
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          612.048109,
+          723.858478,
+          806.109745,
+          644.434526,
+          688.0289,
+          665.187532,
+          847.939692,
+          753.782804,
+          732.596312,
+          638.40671,
+          743.13923,
+          646.053332,
+          702.546011,
+          649.132237,
+          754.113885,
+          746.12654,
+          683.335794,
+          731.679908,
+          612.555248,
+          580.699774
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 0,
+            "offset": 121,
+            "n": 45,
+            "obs_start": 0,
+            "obs_end": 45,
+            "axis": "column",
+            "family": "Fluc/Rluc",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 1.59467351476216e-05,
+            "excess_bits": 463.8200796896684,
+            "log10_chance": -139.6237565778483,
+            "loc": null,
+            "scale": null,
+            "a": 699.9995833759698,
+            "b": 79.99946468213953,
+            "max_abs_resid": 0.004942690559005314,
+            "tolerance": 0.5000000005,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 700.0,
+              "b": 80.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 0,
+            "offset": 121,
+            "n": 45,
+            "obs_start": 0,
+            "obs_end": 45,
+            "axis": "column",
+            "family": "Normalization",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 1.5946735147331752e-05,
+            "excess_bits": 463.8200796896684,
+            "log10_chance": -139.6237565778483,
+            "loc": null,
+            "scale": null,
+            "a": 0.9731241862257634,
+            "b": 0.11121351471646636,
+            "max_abs_resid": 6.87122084375158e-06,
+            "tolerance": 1.2381622461573162e-10,
+            "kit_block": "F1B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.9731241862257634,
+              "b": 0.11121351471646636,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 0,
+            "offset": 18,
+            "n": 18,
+            "obs_start": 9,
+            "obs_end": 27,
+            "axis": "column",
+            "family": "Fluc/Rluc",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.00018725904768810648,
+            "excess_bits": 129.25996546210862,
+            "log10_chance": -38.91112684258492,
+            "loc": null,
+            "scale": null,
+            "a": 40.00083934224254,
+            "b": 6.000630063878325,
+            "max_abs_resid": 0.005419276840093801,
+            "tolerance": 0.05000000005000001,
+            "kit_block": "F1B3",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 40.0,
+              "b": 6.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 0,
+            "offset": 56,
+            "n": 18,
+            "obs_start": 27,
+            "obs_end": 45,
+            "axis": "column",
+            "family": "Fluc/Rluc",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.000174641918274891,
+            "excess_bits": 122.22284780599219,
+            "log10_chance": -36.79274334507726,
+            "loc": null,
+            "scale": null,
+            "a": 43.00015921881357,
+            "b": 6.999106418185134,
+            "max_abs_resid": 0.0050541371148753456,
+            "tolerance": 0.05000000005000001,
+            "kit_block": "F1B4",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 43.0,
+              "b": 7.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 0,
+            "offset": 166,
+            "n": 9,
+            "obs_start": 0,
+            "obs_end": 9,
+            "axis": "column",
+            "family": "Fluc/Rluc",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 6.390010592250959e-06,
+            "excess_bits": 44.658391946997625,
+            "log10_chance": -13.443515534165067,
+            "loc": null,
+            "scale": null,
+            "a": 299.99933352679767,
+            "b": 39.99902409520653,
+            "max_abs_resid": 0.003271302022596956,
+            "tolerance": 0.0050000000050000005,
+            "kit_block": "F1B5",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 300.0,
+              "b": 40.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 0,
+            "offset": 166,
+            "n": 9,
+            "obs_start": 0,
+            "obs_end": 9,
+            "axis": "column",
+            "family": "Normalization",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 6.39001059220643e-06,
+            "excess_bits": 44.658391946997625,
+            "log10_chance": -13.443515534165067,
+            "loc": null,
+            "scale": null,
+            "a": 1.0094039276148044,
+            "b": 0.13458420573075747,
+            "max_abs_resid": 1.100690815269978e-05,
+            "tolerance": 1.1692961074307268e-10,
+            "kit_block": "F1B6",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 1.0094039276148044,
+              "b": 0.13458420573075747,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_legacy, seed 0: 6 matched block(s) ----\nimport numpy as np\nnp.random.seed(0)\n# stream position 18: sheet Fig.6f Fluc/Rluc axis column [family] obs[9:27] (source coordinate units; tier 2, n=18, max|resid|=5.42e-03)\nnp.random.normal(40.0008, 6.00063, 18)\n# stream position 56: sheet Fig.6f Fluc/Rluc axis column [family] obs[27:45] (source coordinate units; tier 2, n=18, max|resid|=5.05e-03)  # 20 draw(s) of this stream consumed in between\nnp.random.normal(43.0002, 6.99911, 18)\n# stream position 121: sheet Fig.6f Fluc/Rluc axis column [family] obs[0:45] (source coordinate units; tier 1, n=45, max|resid|=4.94e-03)  # 47 draw(s) of this stream consumed in between\nnp.random.normal(700, 79.9995, 45)\n# stream position 121: sheet Fig.6f Normalization axis column [family] obs[0:45] (source coordinate units; tier 1, n=45, max|resid|=6.87e-06)\nnp.random.normal(0.973124, 0.111214, 45)\n# stream position 166: sheet Fig.6f Fluc/Rluc axis column [family] obs[0:9] (source coordinate units; tier 2, n=9, max|resid|=3.27e-03)\nnp.random.normal(299.999, 39.999, 9)\n# stream position 166: sheet Fig.6f Normalization axis column [family] obs[0:9] (source coordinate units; tier 2, n=9, max|resid|=1.10e-05)\nnp.random.normal(1.0094, 0.134584, 9)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2",
+            "F1B3",
+            "F1B4",
+            "F1B5",
+            "F1B6"
+          ],
+          "all_reproduced": false,
+          "python": "90 of 144 claimed values reproduced (54 more within the screen's fit tolerance).",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_53692_MOESM13_ESM.xlsx",
+          "cells": [
+            "I3:I47"
+          ],
+          "label": "Fluc/Rluc",
+          "approximate": false,
+          "sheet": "Fig.6f"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_53692_MOESM13_ESM.xlsx",
+          "cells": [
+            "K3:K47"
+          ],
+          "label": "Normalization",
+          "approximate": false,
+          "sheet": "Fig.6f"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_53692_MOESM13_ESM.xlsx",
+          "cells": [
+            "B12:B29"
+          ],
+          "label": "Fluc/Rluc",
+          "approximate": false,
+          "sheet": "Fig.6f"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_53692_MOESM13_ESM.xlsx",
+          "cells": [
+            "B30:B47"
+          ],
+          "label": "Fluc/Rluc",
+          "approximate": false,
+          "sheet": "Fig.6f"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_53692_MOESM13_ESM.xlsx",
+          "cells": [
+            "P3:P11"
+          ],
+          "label": "Fluc/Rluc",
+          "approximate": false,
+          "sheet": "Fig.6f"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_53692_MOESM13_ESM.xlsx",
+          "cells": [
+            "R3:R11"
+          ],
+          "label": "Normalization",
+          "approximate": false,
+          "sheet": "Fig.6f"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2024_53692_MOESM13_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2024_53692_MOESM13_ESM.xlsx, sheet 'Fig.6f').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_d45b40f81fe36de5",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41467-024-53692-6.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; 41467_2024_53692_MOESM13_ESM.xlsx: 2360 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T10:48:22+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Integrative 3D genomics with multi-omics analysis and functional validation of genetic regulatory mechanisms of abdominal fat deposition in chickens"
+}
