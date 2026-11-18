@@ -15,6 +15,10 @@ mechanisms of abdominal fat deposition in chickens." *Nature Communications* 202
 [doi:10.1038/s41467-024-53692-6](https://doi.org/10.1038/s41467-024-53692-6) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC11519623). Northeast Agricultural University, Harbin.
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data file (`41467_2024_53692_MOESM13_ESM.xlsx`), sheet `Fig.6f`, has four panels side by
@@ -180,7 +184,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This research was funded by the National Key R&D Program of China (Grant No. 2021YFD1300100 to H.Z.), the National Natural Science Foundation of China (Grant No. 32372868 to H.Z.), the STI2030–Major Projects (Grant No. 2023ZD0406404 to H.Z.), the earmarked fund for CARS–41 (Grant No. CARS–41 to H.Z.), and the Heilongjiang Postdoctoral Financial Assistance program (Grant No. LBH–Q20006 to H.Z.). The funding body did not have any influence on the design, analysis or reporting of the study."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
